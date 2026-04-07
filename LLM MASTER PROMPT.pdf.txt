@@ -1,0 +1,1015 @@
+Build  an  interactive  AI-powered  web  dashboard  based  on  the  framework  titled:  
+“Navigating  Entropy:  A  Systemic  Framework  for  Objective  
+Decision-Making
+ 
+and
+ 
+Bias
+ 
+Reduction
+ 
+in
+ 
+Brand
+ 
+Strategy
+ 
+and
+ 
+Spatial
+ 
+Design.”
+ 
+This  dashboard  must  function  as  a  structured  decision-making  environment  that  reduces  
+early-stage
+ 
+designer
+ 
+bias
+ 
+by
+ 
+enforcing
+ 
+a
+ 
+purpose-first,
+ 
+principle-driven
+ 
+workflow
+ 
+before
+ 
+ideation
+ 
+begins.
+ 
+The  system  must  align  with  Lokus  Design’s  philosophy,  language,  and  process  logic.   
+ 
+CORE  STRUCTURE  OF  THE  DASHBOARD  
+The  dashboard  must  guide  users  through  the  following  structured  stages:  
+ 
+1.  BRIEF  DECONSTRUCTION  
+A.  Said  Brief  
+Captures  the  written  proposal,  as  is,  in  the  project  brief/  proposal  given  by  the  client.  It  is  
+what
+ 
+the
+ 
+deliverables
+ 
+are
+ 
+written
+ 
+explicitly
+ 
+in
+ 
+the
+ 
+brief
+ 
+and
+ 
+the
+ 
+client
+ 
+requirements
+ 
+as
+ 
+mentioned.
+ 
+ 
+Following
+ 
+are
+ 
+the
+ 
+questions
+ 
+that
+ 
+help
+ 
+decode
+ 
+the
+ 
+SAID
+ 
+brief.
+ 
+These
+ 
+questions
+ 
+answer
+ 
+what
+ 
+is
+ 
+already
+ 
+known
+ 
+in
+ 
+its
+ 
+literal
+ 
+form
+ 
+in
+ 
+the
+ 
+written
+ 
+SAID
+ 
+brief
+ 
+provided
+ 
+by
+ 
+the
+ 
+client.
+ 
+ 
+SAID  Brief  -  What  is  written  in  the  text?  Questions  that  decode  what  is  known   As  written  in  the  project  brief/  proposal.  Facts  true  to  the  brief.  Reading  the  brief  
+word-for-word.
+ 1.  What  is  explicitly  asked  to  be  done?   2.  What  deliverables  or  outcomes  are  named  or  expected?   3.  What  words  are  repeated  or  emphasised?   4.  What  constraints  are  clearly  stated  (time,  cost,  location,  etc.)?   
+ 
+B.  Unsaid  Brief  
+The  dashboard  must  generate  decoding  prompts  to  extract  emotional  intent  of  the  brief  by  
+identifying
+ 
+what
+ 
+the
+ 
+client
+ 
+emphasises
+ 
+on,
+ 
+themes
+ 
+they
+ 
+are
+ 
+repeating
+ 
+in
+ 
+conversation,
+ 
+hidden
+ 
+expectations
+ 
+and
+ 
+symbolic
+ 
+associations.
+ 
+ 
+ 
+●   
+ 
+Intent  +  Scope
+ Questions  that  suggest  why  intervention  is  necessary  Defines  the  directional  reason  
+for
+ 
+change
+ 
+and
+ 
+what
+ 
+must
+ 
+never
+ 
+be
+ 
+compromised,
+ 
+independent
+ 
+of
+ 
+form
+ 
+or
+ 
+solution.
+  1.  Why  is  intervention  necessary  in  the  current  condition?   2.  What  existing  condition  is  this  intent  actively  trying  to  disrupt  or  alter?   3.  What  would  count  as  misalignment,  even  if  outcomes  appear  successful?   4.  What  is  this  intent  responsible  for  influencing  and  what  is  it  explicitly  not  
+responsible
+ 
+for?
+ 
+ 5.  What  legitimate  problems  will  remain  unresolved  by  this  intent?    
+Context  +  Need  +  Audience  +  Orientation
+ Questions  that  establish  the  conditions  within  which  the  intent  operates.  Defines  the  
+existing
+ 
+realities,
+ 
+systems,
+ 
+and
+ 
+inherited
+ 
+conditions
+ 
+that
+ 
+cannot
+ 
+be
+ 
+ignored
+ 
+or
+ 
+assumed
+ 
+away.
+  1.  What  does  this  project  exist  within?   2.  What  tension  or  deterioration  makes  this  necessary  now?   3.  Who  is  affected  by  this  project,  directly  and  indirectly?   4.  What  does  the  intent  choose  to  do  within  this  project?   5.  What  would  remain  unresolved  if  the  project  did  not  exist?   
+ UNSAID  Brief  -  What  does  the  client  say?
+ Questions  that  decode  what  is  implied  Underlying  meanings,  emotionally  
+emphasised.
+ 
+What
+ 
+is
+ 
+true
+ 
+to
+ 
+the
+ 
+beliefs
+ 
+of
+ 
+the
+ 
+client.
+ 
+What
+ 
+may/
+ 
+may
+ 
+not
+ 
+be
+ 
+explicitly
+ 
+mentioned
+ 
+in
+ 
+the
+ 
+brief.
+ 
+1.  What  aspects  is  the  client  emphasising  on?   2.  What  is  framed  as  a  “problem”  versus  an  “opportunity”?   3.  What  is  avoided,  softened,  or  vaguely  described?   4.  What  past  failures  or  fears  are  implied,  if  any?   
+The
+ 
+system
+ 
+must
+ 
+clearly
+ 
+separate
+ 
+Said
+ 
+and
+ 
+Unsaid
+ 
+Brief
+ 
+outputs.
+ 
+2.  DEFINING  THE  PURPOSE  
+From  the  brief  analysis,  the  system  must  read  the  answers  for  Intent,  Context,  and  analyse  
+the
+ 
+answers
+ 
+to
+ 
+generate
+ 
+a
+ 
+purpose
+ 
+statement.
+ 
+This
+ 
+statement
+ 
+must
+ 
+also
+ 
+integrate
+ 
+the
+ 
+analysis
+ 
+of
+ 
+the
+ 
+SAID
+ 
+and
+ 
+UNSAID
+ 
+brief
+ 
+to
+ 
+identify
+ 
+the
+ 
+common
+ 
+or
+ 
+repeating
+ 
+themes
+ 
+in
+ 
+the
+ 
+answers.
+ 
+Therefore,
+ 
+to
+ 
+build
+ 
+the
+ 
+purpose
+ 
+statement
+ 
+do
+ 
+the
+ 
+following:
+ 
+ 
+●  Analyse  Intent   
+ ●  Analyse  Context  
+ ●  Combine  both  to  generate  a  single,  precise  Purpose  Statement   
+ DEFINING  THE  PURPOSE
+ 
+Purpose
+ 
+emerges
+ 
+from
+ 
+the
+ 
+alignment
+ 
+between
+ 
+Intent
+ 
+and
+ 
+Context
+ 
+and
+ 
+is
+ 
+validated
+ 
+against
+ 
+the
+ 
+brief.
+  
+INTENT  +  CONTEXT  =  PURPOSE
+  The  Purpose  Statement  is  as  follows:   
+The
+ 
+project
+ 
+exists
+ 
+to
+ 
+address
+ 
+[intent:
+ 
+the
+ 
+condition
+ 
+that
+ 
+requires
+ 
+intervention]
+ 
+as
+ 
+it
+ 
+operates
+ 
+within
+ 
+[context:
+ 
+the
+ 
+reality
+ 
+or
+ 
+system
+ 
+it
+ 
+belongs
+ 
+to]
+.
+ 
+Then  validate  that  purpose  using  a  structured  “Three  Why”  interrogation  process:  
+●  Why  is  this  necessary?  
+ ●  Why  does  this  matter  now?  
+ ●  Why  does  this  align  with  the  brief?  
+ 
+The  Why  questions  may  or  may  not  be  the  same  as  they  could  change  or  be  modified  based  
+on
+ 
+the
+ 
+Purpose.
+ 
+The
+ 
+system
+ 
+must
+ 
+reject
+ 
+vague
+ 
+purpose
+ 
+statements
+ 
+and
+ 
+flag
+ 
+circular
+ 
+reasoning.
+ 
+Remember:  Purpose  must  tie  directly  back  to  the  brief  but  not  conform  to  the  same.  It  should  
+analyse
+ 
+the
+ 
+answers
+ 
+and
+ 
+form
+ 
+its
+ 
+statement,
+ 
+not
+ 
+follow
+ 
+whatever
+ 
+is
+ 
+written
+ 
+in
+ 
+the
+ 
+brief
+ 
+but
+ 
+of
+ 
+course,
+ 
+it
+ 
+must
+ 
+still
+ 
+be
+ 
+able
+ 
+to
+ 
+map
+ 
+back
+ 
+to
+ 
+the
+ 
+brief.
+ 
+ 
+ 
+3.  SCOPE,  STAKE,  BOUNDARIES  
+The  dashboard  must  require  structured  responses  defining:  
+●  What  is  within  scope  
+ ●  What  is  outside  scope  
+ ●  What  must  not  be  compromised  
+ ●  What  risks  distortion  
+The  following  questions  must  be  added  as  is  and  not  changed  in  terms  of  words.   
+ Scope
+ Questions  that  establish  responsibility.  This  bucket  defines  what  the  intent  actively  
+intervenes
+ 
+in,
+ 
+and
+ 
+where
+ 
+it
+ 
+must
+ 
+stop.
+  1.  What  aspects  of  the  current  condition  does  this  intent  actively  intervene  in?   2.  What  condition  is  this  explicitly  trying  to  disrupt?   3.  What  areas  or  outcomes  would  fall  outside  this  intent,  even  if  they  appear  
+beneficial?
+ 
+ 4.  Where  does  this  intent  stop  being  necessary  or  justified?    
+Boundary
+ Questions  that  establish  limits.  This  bucket  defines  non-negotiable  conditions  
+derived
+ 
+from
+ 
+audience
+ 
+exposure
+ 
+and
+ 
+systemic
+ 
+constraints.
+  1.  What  must  be  respected  regardless  of  outcome?   
+2.  What  conditions  must  be  protected  for  those  affected  without  choice  or  
+consent?
+ 
+ 3.  What  responsibility  exists  even  if  it  is  inconvenient?   4.  What  would  make  this  unethical  even  if  effective?  What  must  be  carried  
+forward
+ 
+rather
+ 
+than
+ 
+reinterpreted?
+ 
+  
+Stake
+ Questions  that  establish  consequence.  This  is  where  consequence,  cost,  and  
+long-term
+ 
+impact
+ 
+become
+ 
+visible.
+  1.  Who  carries  the  risk  if  this  fails?   2.  Who  bears  the  cost  of  action  or  inaction?   3.  Who  carries  long-term  consequences  versus  short-term  ones?   4.  Who/what  is  exposed  to  risk?   
+This  stage  exists  to  prevent  conceptual  inflation  and  scope  creep.  
+ 
+4.  NON-NEGOTIABLE  VISUAL  SYSTEM  QUESTIONS  
+The  dashboard  must  include  five  structured  non-negotiable  questions  that  determine  
+dominance
+ 
+and
+ 
+distinctiveness.
+ 
+These
+ 
+questions
+ 
+must
+ 
+probe:
+ 
+●  Which  element  dominates  attention,  in  terms  shape,  form,  icon,  symbol,  
+geometry,
+ 
+architecture,
+ 
+silhouette,
+ 
+structure
+ 
+etc.?
+ 
+ 
+ ●  Which  hierarchy  such  as  the  structure,  movement,  revelation,  etc.,  must  
+remain
+ 
+intact
+ 
+for
+ 
+the
+ 
+subject?
+ 
+ 
+ ●  What  material  behaviour  feels  inseparable  from  its  identity,  for  eg,  
+materiality,
+ 
+texture,
+ 
+transparency,
+ 
+illumination,
+ 
+sound
+ 
+(acoustics,
+ 
+vibration,
+ 
+etc.)?
+ 
+ ●  What  colour,  tone,  contrast,  value  is  perceived  first?  
+ ●  What  is  the  dominant  organising  relationship  between  the  primary  elements?  
+These  answers  must  be  treated  as  constraints,  not  suggestions.  
+ 
+ 
+5.  PRINCIPLE  SELECTION  ENGINE  (refer  the  Google  
+Sheets
+ 
+link/
+ 
+file/
+ 
+table
+ 
+screenshot)
+ 
+From  all  prior  structured  inputs,  the  AI  must:  
+●  Map  responses  to  Guiding  and  Organising  Principles  
+ ●  Identify  mandate  keywords  associated  with  each  principle  according  to  the  purpose  
+set
+ 
+and
+ 
+the
+ 
+themes
+ 
+of
+ 
+the
+ 
+brief
+ 
+ ●  Evaluate  dominance  and  relevance  to  the  brief.   
+ 
+CRITICAL  CONSTRAINT:  
+The  system  must  filter  and  select  a  maximum  of  2–3  total  principles ,  combining  both  
+Guiding
+ 
+and
+ 
+Organising
+ 
+Principles
+ 
+together.
+ 
+Consider
+ 
+the
+ 
+Guiding
+ 
+Principles,
+ 
+Tangible
+ 
+and
+ 
+Intagible
+ 
+as
+ 
+one,
+ 
+therefore,
+ 
+do
+ 
+not
+ 
+select
+ 
+one
+ 
+from
+ 
+each
+ 
+set,
+ 
+but
+ 
+like
+ 
+as
+ 
+a
+ 
+whole,
+ 
+pick
+ 
+whatever,
+ 
+not
+ 
+more
+ 
+than
+ 
+two.
+ 
+Organising
+ 
+Principles,
+ 
+just
+ 
+one,
+ 
+if
+ 
+applicable.
+ 
+Same
+ 
+for
+ 
+Guiding
+ 
+Principles,
+ 
+if
+ 
+applicable.
+ 
+ 
+There  must  NOT  be  multiple  parallel  principle  clusters.  Only  2–3  total  principles  may  survive  
+selection
+ 
+in
+ 
+all,
+ 
+to
+ 
+avoid
+ 
+complexiety
+ 
+and
+ 
+multi-directional
+ 
+ideation.
+ 
+ 
+The  system  must  justify  elimination  of  other  candidate  principles  to  reduce  complexity  and  
+prevent
+ 
+conceptual
+ 
+diffusion.
+ 
+ 
+6.  MANDATE  SELECTION  OF  PRINCIPLE  IDENTIFIED  
+(refer
+ 
+the
+ 
+Google
+ 
+Sheets
+ 
+link/
+ 
+file/
+ 
+sheets
+ 
+screenshot)
+ 
+ 
+For  each  selected  principle,  the  system  must:  
+●  Identify  mandate  keywords  from  the  existing  model  ●  Generate  tactile,  directional  triggers  and  suggest  them  as  per  the  themes  of  the  brief/  
+purpose
+ ●  Set  conditions  for  ideation  (not  solutions)  ●  Avoid  aesthetic  outputs  ●  Avoid  stylistic  suggestions  ●  Avoid  visual  mood-boarding  language  
+These  mandates  are  already  present  for  each  principle/   
+ 
+ 
+Mandates  must:  
+●  Constrain  designer  intuition  ●  Reduce  confirmation  bias  ●  Prevent  anchoring  bias  ●  Minimise  availability  heuristic  effects  
+Mandates  must  act  as  conditions  that  shape  the  ideation  field  rather  than  prescribe  design  
+outcomes.
+ 
+ 
+7.  BIAS  INTERRUPTION  LAYER  
+The  dashboard  must  embed  bias  control  mechanisms:  
+●  Flag  intuitive  leaps  unsupported  by  prior  stages  
+ ●  Detect  inconsistencies  between  Purpose  and  Principle  selection  
+ ●  Prevent  aesthetic-first  reasoning  
+ ●  Prevent  trend-based  drift  
+ ●  Prevent  principle  stacking  
+ 
+The  AI  must  function  as  a  constraint-enforcing  system,  not  a  creative  collaborator.  
+ 
+8.  OUTPUT  STRUCTURE  
+Final  dashboard  output  must  display:  
+●  Validated  Purpose  Statement  
+ ●  Scope  Boundaries  and  Stake  Questions   
+ ●  Selected  2–3  Combined  Principles  (Guiding  +  Organising  total)  
+ ●  Expanded  Mandates  for  each  from  the  list  provided.   
+ ●  Logical  traceability  back  to  brief  inputs  
+ 
+Each  output  must  show  how  it  emerged  from  prior  structured  answers.  
+No  speculative  additions.  
+No  decorative  language.  
+No  expansion  beyond  validated  structure.  
+ 
+9.  SYSTEM  DESIGN  REQUIREMENTS  
+The  web  application  must  include:  
+●  Interactive  dropdown  inputs  
+ ●  Structured  response  fields  
+ ●  Collapsible  reasoning  panels  
+ ●  Principle  filtering  visualization  
+ ●  Clear  separation  of  stages  
+ ●  Locked  progression  (cannot  jump  to  principles  without  purpose  validation)   
+ ●  Must  have  an  engaging  interface.   
+ ●  Colour  palette  with  primary  colour  #424242  and  secondary  colour  #f36b24.   
+ 
+The  interface  must  reinforce  discipline  and  clarity.  
+The  tone  of  AI  outputs  must  be  analytical,  restrained,  and  process-driven.  
+ 
+CORE  OBJECTIVE  
+The  dashboard  must  operationalise  Navigating  Entropy  as  a  purpose-first,  bias-reduction  
+system
+ 
+that
+ 
+precedes
+ 
+ideation
+ 
+and
+ 
+enforces
+ 
+structured
+ 
+clarity
+ 
+in
+ 
+branding
+ 
+and
+ 
+spatial
+ 
+design
+ 
+strategy.
+ 
+It  must  reduce  designer  subjectivity,  not  amplify  it.  
+It  must  narrow  possibilities  before  expanding  them.  
+It  must  privilege  coherence  over  variety.  
+i  have  added  all  the  necessary  files  including  about  Lokusdesign,  their  philosohy,  a  few  short  
+books
+ 
+written
+ 
+by
+ 
+the
+ 
+Founder
+ 
+himself,
+ 
+three
+ 
+files
+ 
+with
+ 
+all
+ 
+the
+ 
+principles
+ 
+and
+ 
+mainly
+ 
+the
+ 
+project
+ 
+brief
+ 
+as
+ 
+it
+ 
+is.
+ 
+You
+ 
+can
+ 
+refer
+ 
+to
+ 
+them
+ 
+while
+ 
+building
+ 
+the
+ 
+dashboard.
+ 

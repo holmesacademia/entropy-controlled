@@ -1,0 +1,145 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-figma-bg: #F2F2F2;
+  --color-figma-panel: #ffffff;
+  --color-figma-border: #999999;
+  --color-figma-blue: #EE7623;
+  --color-figma-text: #2D2D2D;
+  --color-figma-text-secondary: #757575;
+
+  /* Dark Mode / Hardware Theme */
+  --color-hw-bg: #050505;
+  --color-hw-panel: #141414;
+  --color-hw-border: #2a2a2a;
+  --color-hw-text: #e0e0e0;
+  --color-hw-accent: #EE7623;
+}
+
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--color-figma-bg);
+    color: var(--color-figma-text);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark {
+    background-color: var(--color-hw-bg);
+    color: var(--color-hw-text);
+}
+
+.dark .figma-panel,
+.dark .bg-white {
+    background-color: var(--color-hw-panel) !important;
+    color: var(--color-hw-text) !important;
+    border-color: var(--color-hw-border) !important;
+}
+
+.dark .border,
+.dark .border-figma-border {
+    border-color: var(--color-hw-border) !important;
+}
+
+.dark .text-gray-600,
+.dark .text-gray-500,
+.dark .text-figma-text-secondary {
+    color: #a0a0a0 !important;
+}
+
+.dark .text-figma-text {
+    color: var(--color-hw-text) !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+    background-color: #F5F5F5 !important;
+    color: #2D2D2D !important;
+    border-color: var(--color-hw-border) !important;
+}
+
+.dark .bg-gray-50 {
+    background-color: #0a0a0a !important;
+}
+
+.serif-content {
+    font-family: var(--font-serif);
+    line-height: 1.7;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #d1d1d1;
+    border-radius: 10px;
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #333;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #b1b1b1;
+}
+
+/* Entropy Animation */
+@keyframes entropy-float {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 0.2; }
+  50% { transform: translate(10px, -10px) rotate(180deg); opacity: 0.5; }
+  100% { transform: translate(0, 0) rotate(360deg); opacity: 0.2; }
+}
+
+.entropy-particle {
+  position: absolute;
+  background: var(--color-figma-blue);
+  border-radius: 2px;
+  pointer-events: none;
+  animation: entropy-float infinite linear;
+}
+
+@media print {
+    body {
+        background-color: #fff;
+        overflow: visible;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .summary-print-area {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        animation: none !important;
+    }
+}
+
+.pdf-exporting {
+    padding: 40px !important;
+    background: white !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: 700px !important;
+    max-width: 700px !important;
+    margin: 0 auto !important;
+}
+
+.pdf-exporting .mb-8,
+.pdf-exporting .grid > div {
+    page-break-inside: avoid;
+}
